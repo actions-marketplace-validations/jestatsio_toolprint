@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "status": "0.4.1 published 2026-10-15: npm, GitHub Release assets, docs site; Claude directory submitted (in scan/review); OpenAI draft uploaded with one remaining finding \u2014 local-MCP organization allowlist",
+  "version": "0.4.1",
+  "installationPage": "https://jestatsio.github.io/toolprint/install/",
+  "npm": {
+    "package": "toolprint",
+    "version": "0.4.1"
+  },
+  "claudeDesktop": {
+    "filename": "toolprint-0.4.1.mcpb",
+    "sha256": "efc9b98d24fba4a63762722526ec8ad2f671872df18efac775c4e764c1edfcfa"
+  },
+  "claudeCode": {
+    "filename": "toolprint-0.4.1-claude-code.zip",
+    "sha256": "998f93b7240436b4caa3c7584d7d05cf6b6489ec9115da8b25b1e4951651d22b",
+    "marketplace": "toolprint",
+    "install": "/plugin install toolprint --marketplace jestatsio/toolprint"
+  },
+  "codex": {
+    "filename": "toolprint-0.4.1-codex.zip",
+    "sha256": "561d257beb67c03c313520015b2bfba3d557060828f1dc591b4aba9804b322c3",
+    "marketplaceZip": "toolprint-0.4.1-marketplace.zip",
+    "marketplaceZipSha256": "61ad28669aa9d54933bf9e320411d21e701bf517d628609cff4bf75c43c03760",
+    "install": "codex plugin marketplace add jestatsio/toolprint && codex plugin add toolprint@toolprint",
+    "directoryZip": "toolprint-0.4.1-codex-directory.zip",
+    "directoryZipSha256": "183d2a89a137bbb870b646cbf79ab3a675112cca925169090ed2645b008cfb3f"
+  },
+  "mcpRegistry": {
+    "name": "io.github.jestatsio/toolprint",
+    "status": "published via .github/workflows/mcp-registry.yml (GitHub OIDC) after npm"
+  },
+  "officialDirectorySubmissions": "Claude: submitted. OpenAI: draft complete except organization allowlist for command-line MCPs. See distribution.md",
+  "release": "https://github.com/jestatsio/toolprint/releases/tag/v0.4.1",
+  "claudeDirectory": {
+    "status": "submitted 2026-10-15; security scan, then policy review of pinned-npx holds"
+  },
+  "openAIDirectory": {
+    "status": "draft uploaded 2026-10-15; metadata findings cleared, MCP registered as Desktop only; blocked only on local-MCP organization allowlist (contact OpenAI representative with the organization ID)"
+  }
+}
